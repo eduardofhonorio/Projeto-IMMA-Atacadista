@@ -39,7 +39,10 @@ dependencies:
   firebase_auth: ^6.4.0
   cloud_firestore: ^6.3.0
   google_generative_ai: ^0.4.3
+<<<<<<< HEAD
   http: ^1.6.0
+=======
+>>>>>>> 0d37b67562d14b4b14ed71d8f852f8022340678e
 
 dev_dependencies:
   flutter_test:
